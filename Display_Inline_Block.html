@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Property Example</title>
+    <style>
+        /* Block element */
+        .box {
+            width: 300px;
+            height: 100px;
+            border: 1px solid black;
+            background-color: blueviolet;
+            padding: 10px;
+        }
+
+        /* Inline element styled as block */
+        span {
+            border: 1px solid green;
+            background-color: blue;
+            width: 800px;
+            height: 50px;
+            display: block; /* Changes default inline span to block */
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        /* Inline element default */
+        .inline-span {
+            border: 1px solid red;
+            background-color: tomato;
+            color: white;
+            /* width and height will NOT apply */
+        }
+    </style>
+</head>
+<body>
+    <!-- Block element: starts on new line -->
+    <div class="box">
+        <p>Hello India</p>
+        <p>Hello, this is Mehak</p>
+    </div>
+
+    <!-- Block styled span -->
+    <span>This span is now a block element</span>
+
+    <!-- Default inline span -->
+    <span class="inline-span">This span is inline (default)</span>
+    <span class="inline-span">Another inline span</span>
+</body>
+</html>
