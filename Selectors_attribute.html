@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Attributes & Selectors Example</title>
+    <style>
+        /* Element selector */
+        h1 {
+            color: blue;
+            font-size: 24px;         /* Size of text */
+            font-weight: 100;        /* Thin weight */
+            line-height: 30px;       /* Space between lines */
+            font-family: 'Times New Roman', Times, serif; /* Font family */
+        }
+
+        /* Element selector */
+        p {
+            background-color: blueviolet;
+            padding: 10px;
+        }
+
+        /* ID selector */
+        #para {
+            background-color: bisque;
+            padding: 10px;
+        }
+
+        /* Class selector */
+        .paraclass {
+            color: aquamarine;
+            font-size: 18px;
+        }
+
+        /* Multiple selectors */
+        h1, article {
+            width: 550px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Element selector -->
+    <h1>Welcome</h1>
+
+    <!-- Inline style example -->
+    <p style="background-color: azure;">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum sed iusto error maiores perferendis sequi illo quos assumenda deserunt minima, veniam amet quisquam dolorum! Quis facere repellat aliquid quos iure!
+    </p>
+
+    <p style="background-color: brown;">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa quidem deserunt cumque saepe numquam dolor dolorum reprehenderit dolorem, amet et quod suscipit esse dolores perspiciatis laborum ipsa, dicta in incidunt voluptatum ex itaque qui repellat provident ratione?
+    </p>
+
+    <!-- ID selector -->
+    <p id="para">This paragraph uses an ID selector (#para).</p>
+
+    <!-- Class selector -->
+    <article class="paraclass">
+        This article uses a class selector (.paraclass) to apply color and font-size.
+    </article>
+</body>
+</html>
